@@ -1,0 +1,9 @@
+database:
+  host: postgres
+  port: 5432
+  username: postgres
+  password: postgres123
+  database: comments_db
+rabbitmq:
+  addr: amqp://admin:secure_password@rabbitmq:5672
+  notifications_queue: notifications
